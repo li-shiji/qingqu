@@ -1,0 +1,23 @@
+# Local builds, Finder metadata and release packages
+.build/
+.DS_Store
+._*
+*.app/
+*.zip
+*.dmg
+
+# Keep downloaded media, transcripts and local settings out of source control
+*.mp4
+*.m4a
+*.mp3
+*.mov
+*.wav
+*.aiff
+*.srt
+*.vtt
+*.txt
+.env
+.env.*
+*.pem
+*.p12
+*.key
